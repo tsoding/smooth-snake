@@ -926,6 +926,6 @@ void game_update(f32 dt)
     }
 }
 
-// TODO: inifinite field mechanics
-// TODO: starvation mechanics
+// TODO: infinite field mechanics
+// TODO: starvation mechanics (there should be penalty for wandering for too long?)
 // TODO: bug on wrapping around when eating the first egg
