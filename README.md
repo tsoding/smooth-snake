@@ -7,13 +7,14 @@
 ### Build
 
 ```console
-$ ./build.sh
+$ cc -o nob nob.c
+$ ./nob
 ```
 
 ### Running SDL version
 
 ```console
-$ ./sdl_main
+$ ./build/sdl_main
 ```
 
 ### Running WASM version
